@@ -1,0 +1,97 @@
+/* ==========================================================
+   ESTILOS DE LUMI — paleta tomada del logo
+   Para cambiar colores, edita solo las variables de :root
+   ========================================================== */
+:root {
+  --verde-osc:   #2f4a38;   /* verde del texto "LUMI" */
+  --salvia:      #8fa98f;   /* hojas */
+  --salvia-claro:#dfe8dc;
+  --lavanda:     #b7a3d6;   /* flor de lavanda */
+  --lavanda-claro:#ece6f5;
+  --amarillo:    #f3dc8a;   /* florecitas */
+  --vino:        #7b3a46;   /* borde fino del logo */
+  --crema:       #faf6ee;   /* fondo del logo */
+  --texto:       #3f4f44;
+  --texto-suave: #7d8a80;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  color: var(--texto);
+  background: var(--crema);
+}
+
+.logo { font-family: "Cormorant Garamond", serif; font-weight: 600; letter-spacing: .08em; color: var(--verde-osc); }
+
+a { color: var(--verde-osc); }
+a:hover { color: var(--lavanda); }
+
+/* ---------- Navbar ---------- */
+.lumii-nav { background: var(--crema); border-bottom: 1px solid var(--salvia-claro); }
+.lumii-nav .navbar-brand { font-size: 1.7rem; }
+.nav-logo { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.lumii-nav .nav-link { color: var(--texto); font-weight: 400; }
+.lumii-nav .nav-link:hover { color: var(--lavanda); }
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 3.5rem 0 3rem;
+  background: linear-gradient(135deg, var(--salvia-claro), var(--lavanda-claro) 70%, #fbf3d4);
+  margin-bottom: 3.5rem;
+}
+.hero-logo {
+  width: 170px; height: 170px; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 10px 30px rgba(47, 74, 56, .18);
+  margin-bottom: 1rem;
+}
+.hero-sm { padding: 2.5rem 0; margin-bottom: 2.5rem; }
+.hero h1 { margin: 0; }
+.hero .lead { color: var(--texto); letter-spacing: .15em; text-transform: uppercase; font-size: .95rem; }
+
+/* ---------- Tarjetas de categoría (inicio) ---------- */
+.categoria-card {
+  display: block; text-align: center; text-decoration: none;
+  background: #fff; border-radius: 24px; padding: 1.2rem 1.2rem 1.6rem;
+  box-shadow: 0 8px 24px rgba(143, 169, 143, .25);
+  transition: transform .25s, box-shadow .25s;
+}
+.categoria-card:hover { transform: translateY(-6px); box-shadow: 0 14px 32px rgba(183, 163, 214, .4); }
+.categoria-img { aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden; background: var(--lavanda-claro); }
+.categoria-img img { width: 100%; height: 100%; object-fit: cover; }
+.categoria-card h2 { font-family: "Cormorant Garamond", serif; font-size: 2rem; margin: 1rem 0 .2rem; color: var(--verde-osc); }
+.categoria-card p { margin: 0; color: var(--texto-suave); }
+
+/* ---------- Filtros ---------- */
+.filtro {
+  padding: .45rem 1.4rem; border-radius: 50px; text-decoration: none;
+  background: #fff; border: 1px solid var(--salvia); font-weight: 400;
+}
+.filtro.activo, .filtro:hover { background: var(--verde-osc); border-color: var(--verde-osc); color: #fff; }
+
+/* ---------- Productos ---------- */
+.producto {
+  border: 0; border-radius: 20px; overflow: hidden; background: #fff;
+  box-shadow: 0 6px 20px rgba(143, 169, 143, .2);
+  transition: transform .25s;
+}
+.producto:hover { transform: translateY(-4px); }
+.producto-img { aspect-ratio: 1 / 1; background: var(--salvia-claro); }
+.producto-img img { width: 100%; height: 100%; object-fit: cover; }
+.producto-nombre { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; margin-bottom: .3rem; color: var(--verde-osc); }
+.producto-desc { font-size: .85rem; color: var(--texto-suave); }
+.producto-precio { font-weight: 500; color: var(--vino); }
+
+/* ---------- Botones ---------- */
+.btn-lumii {
+  background: var(--verde-osc); color: #fff; border: 0; border-radius: 50px; font-weight: 400;
+}
+.btn-lumii:hover { background: #3d5f49; color: #fff; }
+.btn-lumii-outline {
+  background: transparent; color: var(--verde-osc); border: 1px solid var(--salvia); border-radius: 50px;
+}
+.btn-lumii-outline:hover { background: var(--salvia-claro); color: var(--verde-osc); }
+
+/* ---------- Footer ---------- */
+.lumii-footer { background: var(--salvia-claro); padding: 2.5rem 0 1.5rem; margin-top: 3rem; color: var(--texto); }
+.lumii-footer a { text-decoration: none; }
